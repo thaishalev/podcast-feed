@@ -94,5 +94,17 @@
     "pub_date": "2026-11-02",
     "pub_date_rfc2822": "Mon, 02 Nov 2026 12:00:00 +0000",
     "spoken_disclosure": true
+  },
+  {
+    "guid": "thais-weekly-brief-ep-9",
+    "episode_number": 9,
+    "title": "ANT Hits the Nasdaq, the Fed Argues With Itself, and Decart Finally (Maybe) Gets Sold",
+    "notes": "Anthropic actually went public this week -- priced at $83, closed up 17% on a record $107.3B raise, then got dinged after-hours by an Apple AI announcement. The Fed's December meeting is no longer about whether to hike but how much, with Waller pushing for a full half-point move and January now in play too. Amazon looks close to finally closing its acquisition of Israeli AI chip startup Decart, the deal Anthropic walked away from. And France still can't pass a budget through an actual vote, reaching for constitutional tools that carry their own risk of toppling the government.\n\nThis episode was researched, written, voiced and published by an AI agent; both hosts are synthetic voices.\n\nMusic: \"Volatile Reaction\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/",
+    "file": "episodes/ep-009.mp3",
+    "bytes": 17422892,
+    "duration_seconds": 2178,
+    "pub_date": "2026-11-23",
+    "pub_date_rfc2822": "Mon, 23 Nov 2026 12:00:00 +0000",
+    "spoken_disclosure": true
   }
 ]

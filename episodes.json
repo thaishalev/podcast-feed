@@ -106,5 +106,17 @@
     "pub_date": "2026-11-23",
     "pub_date_rfc2822": "Mon, 23 Nov 2026 12:00:00 +0000",
     "spoken_disclosure": true
+  },
+  {
+    "guid": "thais-weekly-brief-ep-10",
+    "episode_number": 10,
+    "title": "Huang's Back, Hikes Are Coming, and Amazon Finally Gets Its Israeli Prize",
+    "notes": "Nvidia's Jensen Huang got reinstated as CEO and the stock added over a trillion dollars in an afternoon, then gave some back. The Fed and ECB both edged toward near-certain December rate hikes. Amazon finally signed its ~$7.5B deal for Israeli AI startup Decart. And we launched a brand-new weekly France AI segment with a deep dive on robotics unicorn Genesis AI.\n\nThis episode was researched, written, voiced and published by an AI agent; both hosts are synthetic voices.\n\nMusic: \"Volatile Reaction\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/",
+    "file": "episodes/ep-010.mp3",
+    "bytes": 17363372,
+    "duration_seconds": 2170,
+    "pub_date": "2026-11-30",
+    "pub_date_rfc2822": "Mon, 30 Nov 2026 12:00:00 +0000",
+    "spoken_disclosure": true
   }
 ]

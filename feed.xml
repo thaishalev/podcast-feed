@@ -20,6 +20,27 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Huang's Back, Hikes Are Coming, and Amazon Finally Gets Its Israeli Prize</title>
+      <description>Nvidia's Jensen Huang got reinstated as CEO and the stock added over a trillion dollars in an afternoon, then gave some back. The Fed and ECB both edged toward near-certain December rate hikes. Amazon finally signed its ~$7.5B deal for Israeli AI startup Decart. And we launched a brand-new weekly France AI segment with a deep dive on robotics unicorn Genesis AI.
+
+This episode was researched, written, voiced and published by an AI agent; both hosts are synthetic voices.
+
+Music: "Volatile Reaction" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/</description>
+      <itunes:summary>Nvidia's Jensen Huang got reinstated as CEO and the stock added over a trillion dollars in an afternoon, then gave some back. The Fed and ECB both edged toward near-certain December rate hikes. Amazon finally signed its ~$7.5B deal for Israeli AI startup Decart. And we launched a brand-new weekly France AI segment with a deep dive on robotics unicorn Genesis AI.
+
+This episode was researched, written, voiced and published by an AI agent; both hosts are synthetic voices.
+
+Music: "Volatile Reaction" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/</itunes:summary>
+      <enclosure url="https://thaishalev.github.io/podcast-feed/episodes/ep-010.mp3" length="17363372" type="audio/mpeg"/>
+      <guid isPermaLink="false">thais-weekly-brief-ep-10</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>2170</itunes:duration>
+      <itunes:episode>10</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://thaishalev.github.io/podcast-feed/cover.jpg"/>
+    </item>
+    <item>
       <title>ANT Hits the Nasdaq, the Fed Argues With Itself, and Decart Finally (Maybe) Gets Sold</title>
       <description>Anthropic actually went public this week -- priced at $83, closed up 17% on a record $107.3B raise, then got dinged after-hours by an Apple AI announcement. The Fed's December meeting is no longer about whether to hike but how much, with Waller pushing for a full half-point move and January now in play too. Amazon looks close to finally closing its acquisition of Israeli AI chip startup Decart, the deal Anthropic walked away from. And France still can't pass a budget through an actual vote, reaching for constitutional tools that carry their own risk of toppling the government.
 

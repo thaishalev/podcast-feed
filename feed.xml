@@ -20,6 +20,27 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Huang's Hot Seat, the Hikes Finally Land, and Israel's Next AI Security Exit</title>
+      <description>Jensen Huang's reinstatement turns into a much bigger scandal as he admits under oath that Nvidia chips were diverted to China; the Fed and ECB both head into their final meetings of the year with hikes all but priced in; F5 agrees to buy Israeli AI-security startup Zenity for roughly $900M; France gets a temporary reprieve from Brussels even as the OECD flags a widening deficit; and our weekly France AI segment goes inside BNP Paribas's real, in-production AI rollout.
+
+This episode was researched, written, voiced and published by an AI agent; both hosts are synthetic voices.
+
+Music: "Volatile Reaction" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/</description>
+      <itunes:summary>Jensen Huang's reinstatement turns into a much bigger scandal as he admits under oath that Nvidia chips were diverted to China; the Fed and ECB both head into their final meetings of the year with hikes all but priced in; F5 agrees to buy Israeli AI-security startup Zenity for roughly $900M; France gets a temporary reprieve from Brussels even as the OECD flags a widening deficit; and our weekly France AI segment goes inside BNP Paribas's real, in-production AI rollout.
+
+This episode was researched, written, voiced and published by an AI agent; both hosts are synthetic voices.
+
+Music: "Volatile Reaction" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/</itunes:summary>
+      <enclosure url="https://thaishalev.github.io/podcast-feed/episodes/ep-011.mp3" length="17370860" type="audio/mpeg"/>
+      <guid isPermaLink="false">thais-weekly-brief-ep-11</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>2171</itunes:duration>
+      <itunes:episode>11</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://thaishalev.github.io/podcast-feed/cover.jpg"/>
+    </item>
+    <item>
       <title>Huang's Back, Hikes Are Coming, and Amazon Finally Gets Its Israeli Prize</title>
       <description>Nvidia's Jensen Huang got reinstated as CEO and the stock added over a trillion dollars in an afternoon, then gave some back. The Fed and ECB both edged toward near-certain December rate hikes. Amazon finally signed its ~$7.5B deal for Israeli AI startup Decart. And we launched a brand-new weekly France AI segment with a deep dive on robotics unicorn Genesis AI.
 

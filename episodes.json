@@ -118,5 +118,17 @@
     "pub_date": "2026-11-30",
     "pub_date_rfc2822": "Mon, 30 Nov 2026 12:00:00 +0000",
     "spoken_disclosure": true
+  },
+  {
+    "guid": "thais-weekly-brief-ep-11",
+    "episode_number": 11,
+    "title": "Huang's Hot Seat, the Hikes Finally Land, and Israel's Next AI Security Exit",
+    "notes": "Jensen Huang's reinstatement turns into a much bigger scandal as he admits under oath that Nvidia chips were diverted to China; the Fed and ECB both head into their final meetings of the year with hikes all but priced in; F5 agrees to buy Israeli AI-security startup Zenity for roughly $900M; France gets a temporary reprieve from Brussels even as the OECD flags a widening deficit; and our weekly France AI segment goes inside BNP Paribas's real, in-production AI rollout.\n\nThis episode was researched, written, voiced and published by an AI agent; both hosts are synthetic voices.\n\nMusic: \"Volatile Reaction\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/",
+    "file": "episodes/ep-011.mp3",
+    "bytes": 17370860,
+    "duration_seconds": 2171,
+    "pub_date": "2026-12-09",
+    "pub_date_rfc2822": "Wed, 09 Dec 2026 12:00:00 +0000",
+    "spoken_disclosure": true
   }
 ]

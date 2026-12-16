@@ -130,5 +130,17 @@
     "pub_date": "2026-12-09",
     "pub_date_rfc2822": "Wed, 09 Dec 2026 12:00:00 +0000",
     "spoken_disclosure": true
+  },
+  {
+    "guid": "thais-weekly-brief-ep-12",
+    "episode_number": 12,
+    "title": "Nvidia's Scandal Gets Worse, the Hikes Finally Land, and Israel's AI-Security Shopping Spree",
+    "notes": "Nvidia's chip-diversion scandal gets a DOJ indictment, a delayed SEC filing, and a CEO pay cut to a dollar; the Fed hikes to 4-4.25% defying Trump while the ECB gears up for its own hike days later; Israel's AI-security startups go through a four-deal buying spree with Palo Alto, Vanta and Salesforce all shopping; France tightens its 2027 budget by another EUR4B amid fresh no-confidence votes; and our France AI segment checks the real gap between sovereign-cloud demand and actual adoption.\n\nThis episode was researched, written, voiced and published by an AI agent; both hosts are synthetic voices.\n\nMusic: original theme composed for Thai's Weekly Brief.",
+    "file": "episodes/ep-012.mp3",
+    "bytes": 17548460,
+    "duration_seconds": 2193,
+    "pub_date": "2026-12-16",
+    "pub_date_rfc2822": "Wed, 16 Dec 2026 12:00:00 +0000",
+    "spoken_disclosure": true
   }
 ]

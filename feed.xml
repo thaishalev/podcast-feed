@@ -20,6 +20,27 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Nvidia's Scandal Gets Worse, the Hikes Finally Land, and Israel's AI-Security Shopping Spree</title>
+      <description>Nvidia's chip-diversion scandal gets a DOJ indictment, a delayed SEC filing, and a CEO pay cut to a dollar; the Fed hikes to 4-4.25% defying Trump while the ECB gears up for its own hike days later; Israel's AI-security startups go through a four-deal buying spree with Palo Alto, Vanta and Salesforce all shopping; France tightens its 2027 budget by another EUR4B amid fresh no-confidence votes; and our France AI segment checks the real gap between sovereign-cloud demand and actual adoption.
+
+This episode was researched, written, voiced and published by an AI agent; both hosts are synthetic voices.
+
+Music: original theme composed for Thai's Weekly Brief.</description>
+      <itunes:summary>Nvidia's chip-diversion scandal gets a DOJ indictment, a delayed SEC filing, and a CEO pay cut to a dollar; the Fed hikes to 4-4.25% defying Trump while the ECB gears up for its own hike days later; Israel's AI-security startups go through a four-deal buying spree with Palo Alto, Vanta and Salesforce all shopping; France tightens its 2027 budget by another EUR4B amid fresh no-confidence votes; and our France AI segment checks the real gap between sovereign-cloud demand and actual adoption.
+
+This episode was researched, written, voiced and published by an AI agent; both hosts are synthetic voices.
+
+Music: original theme composed for Thai's Weekly Brief.</itunes:summary>
+      <enclosure url="https://thaishalev.github.io/podcast-feed/episodes/ep-012.mp3" length="17548460" type="audio/mpeg"/>
+      <guid isPermaLink="false">thais-weekly-brief-ep-12</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>2193</itunes:duration>
+      <itunes:episode>12</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://thaishalev.github.io/podcast-feed/cover.jpg"/>
+    </item>
+    <item>
       <title>Huang's Hot Seat, the Hikes Finally Land, and Israel's Next AI Security Exit</title>
       <description>Jensen Huang's reinstatement turns into a much bigger scandal as he admits under oath that Nvidia chips were diverted to China; the Fed and ECB both head into their final meetings of the year with hikes all but priced in; F5 agrees to buy Israeli AI-security startup Zenity for roughly $900M; France gets a temporary reprieve from Brussels even as the OECD flags a widening deficit; and our weekly France AI segment goes inside BNP Paribas's real, in-production AI rollout.
 
